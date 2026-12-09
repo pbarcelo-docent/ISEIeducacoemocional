@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Missió: Desactivar la violència — Escape room socioeducatiu</title>
+<style>
+:root{--ink:#17243a;--muted:#607086;--paper:#f4f6fb;--card:#fff;--blue:#2456a6;--cyan:#dff4f3;--gold:#f2c66d;--line:#dce3ee;--green:#18794e;--red:#a83d43}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(125deg,#142746,#2456a6);color:#fff;padding:42px 22px 34px}
+.wrap{max-width:980px;margin:auto;padding:0 20px}
+.kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:800;color:#b9d6ff}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.05;margin:.45rem 0 1rem}
+header p{max-width:760px;color:#e5edfb;font-size:1.08rem}
+.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}.pill{border:1px solid #ffffff55;border-radius:99px;padding:6px 12px;font-size:.85rem}
+main{padding:28px 0 60px}.notice{background:#fff8e8;border-left:5px solid var(--gold);padding:15px 18px;border-radius:10px;margin-bottom:22px}
+.progressbox,.mission,.reference,.final{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0;box-shadow:0 5px 18px #1c31500a}
+.progresshead{display:flex;justify-content:space-between;gap:12px;align-items:center}.track{height:10px;background:#e8edf5;border-radius:99px;overflow:hidden;margin-top:12px}.bar{height:100%;width:0;background:linear-gradient(90deg,#2b70c9,#36a6a0);transition:width .3s}
+h2{font-size:1.45rem;margin:.1rem 0 .45rem}h3{margin:.25rem 0 .5rem;font-size:1.08rem}
+.missionhead{display:flex;gap:14px;align-items:flex-start}.num{flex:0 0 42px;height:42px;border-radius:12px;background:#e8f0ff;color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:1.1rem}
+.tag{font-size:.76rem;color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.prompt{background:#f6f8fc;border-radius:12px;padding:15px;margin:15px 0}
+.options{display:grid;gap:9px;margin:12px 0}.option{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:white;cursor:pointer}.option:hover{border-color:#8ba9d8}.option input{margin-top:5px;accent-color:var(--blue)}
+textarea,input[type=text]{width:100%;border:1px solid #cbd5e1;border-radius:10px;padding:11px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:92px;resize:vertical}
+button{border:0;border-radius:10px;padding:11px 16px;font:inherit;font-weight:750;cursor:pointer;background:var(--blue);color:white}button:hover{filter:brightness(1.08)}button.secondary{background:#e8eef8;color:var(--ink)}button:disabled{opacity:.45;cursor:not-allowed}
+.feedback{margin-top:12px;padding:11px 13px;border-radius:10px;display:none}.feedback.good{display:block;background:#e7f6ee;color:#145c3d}.feedback.bad{display:block;background:#fff0ef;color:#8b2f36}
+.unlock{display:none;margin-top:13px;background:#eef8f3;border:1px dashed #5caa81;border-radius:10px;padding:12px}.unlock strong{font-size:1.5rem;letter-spacing:.12em;color:#145c3d}
+.mission.locked{opacity:.58}.mission.locked .missionbody{display:none}.locknote{color:var(--muted);font-size:.9rem}
+.reference ul{padding-left:22px}.reference li{margin:7px 0}.final{background:#142746;color:white;border:0}.final p{color:#dbe7f8}.codebox{background:#fff;color:#142746;padding:15px;border-radius:12px;font-weight:900;font-size:1.6rem;letter-spacing:.12em;text-align:center;margin:15px 0}.final input{margin:8px 0 12px}
+.small{font-size:.9rem;color:var(--muted)}footer{text-align:center;color:var(--muted);padding:20px;font-size:.85rem}
+@media print{body{background:white;font-size:11pt}header{background:#142746!important;print-color-adjust:exact;-webkit-print-color-adjust:exact;padding:20px}.wrap{max-width:none;padding:0 8px}main{padding:10px 0}.progressbox{display:none}.mission,.reference,.final{box-shadow:none;break-inside:avoid;border:1px solid #bbb}.mission.locked .missionbody{display:block}.mission.locked{opacity:1}.locknote,button,.feedback,.unlock{display:none!important}textarea,input{border:1px solid #888!important;min-height:48px}.final{background:#142746!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}footer{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">CFGS · Intervenció socioeducativa</div>
+<h1>MISSIÓ: DESACTIVAR<br>LA VIOLÈNCIA</h1>
+<p>Escape room formatiu sobre intel·ligència emocional, empatia i resolució no violenta de conflictes. La teva tasca és analitzar situacions, prendre decisions professionals i desbloquejar el codi final.</p>
+<div class="meta"><span class="pill">4 missions</span><span class="pill">Nivell avançat</span><span class="pill">Treball individual o en parella</span><span class="pill">Temps orientatiu: 35–45 min</span></div>
+</div></header>
+<main class="wrap">
+<div class="notice"><strong>Repte professional:</strong> no n'hi ha prou amb identificar emocions. Cal interpretar què passa, valorar les necessitats de les persones implicades i proposar una intervenció segura, respectuosa i no culpabilitzadora. La regulació emocional no justifica mai la violència ni trasllada a la víctima la responsabilitat de prevenir-la.</div>
+<section class="progressbox">
+<div class="progresshead"><div><strong>Progrés de la missió</strong><div class="small" id="progressText">0 de 4 missions superades</div></div><strong id="percent">0%</strong></div>
+<div class="track"><div class="bar" id="bar"></div></div>
+</section>
+
+<section class="reference">
+<div class="tag">Abans de començar · continguts clau</div><h2>Kit d'intervenció emocional</h2>
+<ul>
+<li><strong>Autoconsciència:</strong> reconèixer i posar nom a les pròpies emocions, sensacions i desencadenants.</li>
+<li><strong>Autoregulació:</strong> gestionar la resposta pròpia davant la tensió, sense reprimir l'emoció ni descarregar-la sobre altres persones.</li>
+<li><strong>Empatia:</strong> comprendre possibles vivències i conseqüències emocionals des de la perspectiva de l'altra persona, sense donar per fet que sabem què sent.</li>
+<li><strong>Resolució no violenta de conflictes:</strong> escolta, diàleg, identificació de necessitats, límits clars, acords i seguiment.</li>
+<li><strong>Aplicació socioeducativa:</strong> tallers d'educació emocional, pràctiques de reconeixement i expressió emocional, estratègies per gestionar la tensió i anàlisi de casos sobre les conseqüències de la violència.</li>
+</ul>
+<p class="small">Daniel Goleman és un dels autors de referència en la divulgació del concepte d'intel·ligència emocional. En la pràctica professional, aquestes competències s'han d'integrar amb la perspectiva de drets, la protecció de les persones i l'anàlisi del context.</p>
+</section>
+
+<section class="mission" id="m1">
+<div class="missionhead"><div class="num">01</div><div><div class="tag">Missió 1 · Anàlisi i diagnòstic</div><h2>La sala de control emocional</h2><p class="small">Identifica què està passant abans de decidir com intervenir.</p></div></div>
+<div class="missionbody">
+<div class="prompt"><strong>Situació:</strong> durant una activitat grupal, una persona jove rep una crítica davant la resta. Alça la veu, interromp i colpeja la taula. Una altra persona del grup deixa de parlar i evita el contacte visual.</div>
+<p><strong>Quina és la primera resposta professional més adequada?</strong></p>
+<div class="options" id="q1">
+<label class="option"><input type="radio" name="q1" value="a"> Exigir una disculpa immediata davant del grup perquè entengui que el seu comportament és inacceptable.</label>
+<label class="option"><input type="radio" name="q1" value="b"> Aturar l'escalada, garantir la seguretat, mantenir un to serè i observar què necessita cada persona abans d'obrir un diàleg.</label>
+<label class="option"><input type="radio" name="q1" value="c"> Restar importància a l'incident per evitar que el conflicte guanyi protagonisme.</label>
+<label class="option"><input type="radio" name="q1" value="d"> Demanar a la persona que ha rebut la crítica que expliqui què ha fet per provocar aquesta reacció.</label>
+</div>
+<button onclick="checkChoice(1,'b','La prioritat és la seguretat i la desescalada. Després es podrà explorar què ha passat, sense humiliar ni culpabilitzar.')">Validar resposta</button>
+<div class="feedback" id="f1"></div><div class="unlock" id="u1">Primera xifra del codi: <strong>4</strong></div>
+</div></section>
+
+<section class="mission locked" id="m2">
+<div class="missionhead"><div class="num">02</div><div><div class="tag">Missió 2 · Autoconsciència i autoregulació</div><h2>El mirall de la intervenció</h2><p class="small">La professional també forma part de la situació i ha de regular la seva resposta.</p></div></div>
+<div class="locknote">🔒 Completa la missió anterior per desbloquejar aquest repte.</div>
+<div class="missionbody">
+<div class="prompt"><strong>Situació:</strong> una persona participant qüestiona repetidament les teves indicacions. Notes que t'estàs irritant i tens ganes de respondre amb un to tallant.</div>
+<p><strong>Escriu una seqüència breu de tres passos que puguis aplicar per actuar amb autoconsciència i autoregulació.</strong></p>
+<textarea id="a2" placeholder="1. Reconec...&#10;2. Em dono un marge per...&#10;3. Responc..."></textarea>
+<p class="small">La resposta ha d'incloure: identificar el senyal emocional, regular la reacció i escollir una resposta professional.</p>
+<button onclick="checkText(2)">Validar missió</button>
+<div class="feedback" id="f2"></div><div class="unlock" id="u2">Segona xifra del codi: <strong>7</strong></div>
+</div></section>
+
+<section class="mission locked" id="m3">
+<div class="missionhead"><div class="num">03</div><div><div class="tag">Missió 3 · Empatia i impacte</div><h2>Canviar de perspectiva</h2><p class="small">Analitza l'impacte sense parlar en nom de la persona afectada.</p></div></div>
+<div class="locknote">🔒 Completa la missió anterior per desbloquejar aquest repte.</div>
+<div class="missionbody">
+<div class="prompt"><strong>Cas:</strong> en un grup de missatgeria, diverses persones comparteixen una imatge humiliant d'una companya. Quan ella deixa d'assistir a les activitats, algú comenta: «No n'hi ha per tant; només era una broma».</div>
+<p><strong>Quina intervenció reflecteix millor una mirada empàtica i professional?</strong></p>
+<div class="options" id="q3">
+<label class="option"><input type="radio" name="q3" value="a"> Explicar a la companya que ha d'aprendre a no donar tanta importància als comentaris.</label>
+<label class="option"><input type="radio" name="q3" value="b"> Suposar que se sent avergonyida i parlar amb el grup en nom seu sense consultar-la.</label>
+<label class="option"><input type="radio" name="q3" value="c"> Aturar la difusió, escoltar-la en un espai segur, respectar què vol compartir i valorar amb ella les mesures de protecció i suport.</label>
+<label class="option"><input type="radio" name="q3" value="d"> Organitzar una mediació immediata entre totes les persones implicades, encara que ella no hi vulgui participar.</label>
+</div>
+<button onclick="checkChoice(3,'c','L’empatia no és endevinar què sent ni forçar una trobada. És escoltar, reconèixer l’impacte, respectar l’autonomia i activar protecció.')">Validar resposta</button>
+<div class="feedback" id="f3"></div><div class="unlock" id="u3">Tercera xifra del codi: <strong>2</strong></div>
+</div></section>
+
+<section class="mission locked" id="m4">
+<div class="missionhead"><div class="num">04</div><div><div class="tag">Missió 4 · Disseny d'intervenció</div><h2>El pla per trencar el cicle</h2><p class="small">Transforma els continguts en una proposta socioeducativa aplicable.</p></div></div>
+<div class="locknote">🔒 Completa la missió anterior per desbloquejar aquest repte.</div>
+<div class="missionbody">
+<div class="prompt"><strong>Encàrrec:</strong> dissenya una microintervenció de 20 minuts per a un grup de joves. L'objectiu és entrenar habilitats emocionals i prevenir respostes violentes davant situacions de tensió.</div>
+<p><strong>Descriu una proposta concreta</strong> que inclogui: (1) objectiu d'aprenentatge, (2) dinàmica o activitat, (3) com treballaràs autoconsciència, autoregulació o empatia, i (4) com tancaries l'activitat i comprovaries què han après.</p>
+<textarea id="a4" placeholder="Objectiu:...&#10;Dinàmica:...&#10;Competència emocional:...&#10;Tancament i avaluació:..."></textarea>
+<button onclick="checkText(4)">Validar missió</button>
+<div class="feedback" id="f4"></div><div class="unlock" id="u4">Quarta xifra del codi: <strong>9</strong></div>
+</div></section>
+
+<section class="final" id="final">
+<div class="tag" style="color:#b9d6ff">Desbloqueig final</div>
+<h2>Has arribat al centre de control</h2>
+<p>Quan hagis superat les quatre missions, apareixerà el codi de verificació. Copia'l i lliura'l a l'activitat de Classroom per acreditar que has arribat al final.</p>
+<div class="codebox" id="finalCode">🔒 · · · ·</div>
+<div id="finalMessage" class="small" style="color:#dbe7f8">Supera totes les missions per revelar el codi.</div>
+<label for="classroomName">Nom o identificador per al teu registre (opcional)</label>
+<input id="classroomName" type="text" placeholder="Escriu el teu nom">
+<button class="secondary" onclick="copyCode()" id="copyBtn" disabled>Copia el codi per a Classroom</button>
+<p class="small" style="color:#dbe7f8;margin-top:16px">Recorda: el codi acredita que has completat el recorregut, però no substitueix la qualitat de les teves respostes.</p>
+</section>
+
+<section class="reference">
+<h2>Reflexió de transferència professional</h2>
+<p>Abans de tancar, completa aquesta frase en el teu quadern o en la tasca de Classroom:</p>
+<p><em>«En una intervenció socioeducativa davant una situació de tensió, evitaré _________ i prioritzaré _________ perquè _________.»</em></p>
+</section>
+<div style="display:flex;flex-wrap:wrap;gap:10px;margin:24px 0">
+<button onclick="window.print()">Descarrega / imprimeix en PDF</button>
+<button class="secondary" onclick="window.location.reload()">Reinicia l'escape room</button>
+</div>
+<p class="small">Per obtenir el PDF: prem «Descarrega / imprimeix en PDF» i, a la finestra d'impressió, selecciona «Desa com a PDF». En paper, les missions també es mostren completes.</p>
+</main>
+<footer>Material de repàs · CFGS · Intervenció socioeducativa</footer>
+<script>
+const done=new Set();
+function update(){
+ const n=done.size;document.getElementById('progressText').textContent=n+' de 4 missions superades';
+ document.getElementById('percent').textContent=Math.round(n/4*100)+'%';
+ document.getElementById('bar').style.width=(n/4*100)+'%';
+ for(let i=1;i<=4;i++){const el=document.getElementById('m'+i);if(i===1||done.has(i-1)){el.classList.remove('locked');el.querySelector('.locknote')?.remove();}}
+ if(n===4){document.getElementById('finalCode').textContent='4729';document.getElementById('finalMessage').textContent='Codi desbloquejat. Copia’l i lliura’l a Classroom.';document.getElementById('copyBtn').disabled=false;}
+}
+function feedback(id,ok,msg){const f=document.getElementById('f'+id);f.className='feedback '+(ok?'good':'bad');f.textContent=msg;}
+function complete(id){done.add(id);document.getElementById('u'+id).style.display='block';update();}
+function checkChoice(id,correct,msg){const selected=document.querySelector('input[name="q'+id+'"]:checked');if(!selected){feedback(id,false,'Selecciona una resposta abans de validar.');return;}if(selected.value===correct){feedback(id,true,'Missió superada. '+msg);complete(id);}else{feedback(id,false,'Encara no. Revisa el criteri professional: seguretat, respecte, autonomia i no culpabilització. Torna-ho a provar.');}}
+function checkText(id){
+ const value=document.getElementById(id===2?'a2':'a4').value.trim();
+ if(value.length<55){feedback(id,false,'La resposta és massa breu. Desenvolupa el raonament amb accions concretes i criteris professionals.');return;}
+ const lower=value.toLowerCase();
+ const terms=id===2?['emoc','respir','paus','calm','regular','to','escolt','recon','dist']:['objectiu','activ','dinà','tanc','avalu','empati','emoc','autoregul','autoconsci'];
+ const count=terms.filter(t=>lower.includes(t)).length;
+ if(count<(id===2?2:3)){feedback(id,false,id===2?'Fes explícits com a mínim dos elements: reconèixer l’emoció, fer una pausa, regular la resposta o escollir un to i una conducta adequats.':'Concreta millor la proposta: objectiu, dinàmica, competència emocional i tancament/avaluació.');return;}
+ feedback(id,true,id===2?'Missió superada. Has identificat elements de regulació i resposta professional.':'Missió superada. Has plantejat una intervenció transferible a la pràctica socioeducativa.');complete(id);
+}
+function copyCode(){const code='4729';if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(()=>{document.getElementById('finalMessage').textContent='Codi copiat: '+code+'. Ara enganxa’l a Classroom.';}).catch(()=>{document.getElementById('finalMessage').textContent='El teu codi és 4729. Copia’l manualment a Classroom.';});}else{document.getElementById('finalMessage').textContent='El teu codi és 4729. Copia’l manualment a Classroom.';}}
+</script>
+</body></html>
